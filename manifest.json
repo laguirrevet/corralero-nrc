@@ -1,0 +1,24 @@
+{
+  "name": "Nutrición Corralero",
+  "short_name": "Corralero",
+  "description": "Calculadora de raciones NRC para el caballo corralero chileno",
+  "start_url": "/corralero-nrc/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1D9E75",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
